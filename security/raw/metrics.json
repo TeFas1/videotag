@@ -1,0 +1,607 @@
+{
+  "root": "D:\\project",
+  "areas": [
+    {
+      "key": "product_src",
+      "label": "产品源码 videotag/src",
+      "path": "videotag/src",
+      "summary": {
+        "files": 36,
+        "total": 12203,
+        "blank": 1227,
+        "comment": 505,
+        "effective": 10471
+      },
+      "files": [
+        {
+          "total": 98,
+          "blank": 9,
+          "comment": 5,
+          "effective": 84,
+          "path": "videotag/src/videotag/Main.java"
+        },
+        {
+          "total": 118,
+          "blank": 16,
+          "comment": 9,
+          "effective": 93,
+          "path": "videotag/src/videotag/model/AppData.java"
+        },
+        {
+          "total": 30,
+          "blank": 5,
+          "comment": 7,
+          "effective": 18,
+          "path": "videotag/src/videotag/model/CollectionDef.java"
+        },
+        {
+          "total": 51,
+          "blank": 7,
+          "comment": 12,
+          "effective": 32,
+          "path": "videotag/src/videotag/model/FolderTagRule.java"
+        },
+        {
+          "total": 26,
+          "blank": 4,
+          "comment": 5,
+          "effective": 17,
+          "path": "videotag/src/videotag/model/Library.java"
+        },
+        {
+          "total": 19,
+          "blank": 2,
+          "comment": 6,
+          "effective": 11,
+          "path": "videotag/src/videotag/model/Settings.java"
+        },
+        {
+          "total": 30,
+          "blank": 6,
+          "comment": 2,
+          "effective": 22,
+          "path": "videotag/src/videotag/model/Tag.java"
+        },
+        {
+          "total": 58,
+          "blank": 12,
+          "comment": 2,
+          "effective": 44,
+          "path": "videotag/src/videotag/model/VideoItem.java"
+        },
+        {
+          "total": 180,
+          "blank": 26,
+          "comment": 8,
+          "effective": 146,
+          "path": "videotag/src/videotag/SelfTest.java"
+        },
+        {
+          "total": 281,
+          "blank": 26,
+          "comment": 16,
+          "effective": 239,
+          "path": "videotag/src/videotag/store/DataTransfer.java"
+        },
+        {
+          "total": 324,
+          "blank": 28,
+          "comment": 10,
+          "effective": 286,
+          "path": "videotag/src/videotag/store/Json.java"
+        },
+        {
+          "total": 139,
+          "blank": 21,
+          "comment": 11,
+          "effective": 107,
+          "path": "videotag/src/videotag/store/LibraryService.java"
+        },
+        {
+          "total": 289,
+          "blank": 33,
+          "comment": 36,
+          "effective": 220,
+          "path": "videotag/src/videotag/store/LibrarySync.java"
+        },
+        {
+          "total": 71,
+          "blank": 9,
+          "comment": 1,
+          "effective": 61,
+          "path": "videotag/src/videotag/store/Scanner.java"
+        },
+        {
+          "total": 309,
+          "blank": 28,
+          "comment": 15,
+          "effective": 266,
+          "path": "videotag/src/videotag/store/Store.java"
+        },
+        {
+          "total": 94,
+          "blank": 10,
+          "comment": 19,
+          "effective": 65,
+          "path": "videotag/src/videotag/store/TagOps.java"
+        },
+        {
+          "total": 239,
+          "blank": 20,
+          "comment": 13,
+          "effective": 206,
+          "path": "videotag/src/videotag/store/Thumbs.java"
+        },
+        {
+          "total": 152,
+          "blank": 14,
+          "comment": 10,
+          "effective": 128,
+          "path": "videotag/src/videotag/store/VolumeUtil.java"
+        },
+        {
+          "total": 80,
+          "blank": 8,
+          "comment": 4,
+          "effective": 68,
+          "path": "videotag/src/videotag/ui/BackgroundPanel.java"
+        },
+        {
+          "total": 670,
+          "blank": 66,
+          "comment": 33,
+          "effective": 571,
+          "path": "videotag/src/videotag/ui/FileBrowserPanel.java"
+        },
+        {
+          "total": 489,
+          "blank": 53,
+          "comment": 16,
+          "effective": 420,
+          "path": "videotag/src/videotag/ui/FolderChooser.java"
+        },
+        {
+          "total": 380,
+          "blank": 37,
+          "comment": 13,
+          "effective": 330,
+          "path": "videotag/src/videotag/ui/FolderPopup.java"
+        },
+        {
+          "total": 221,
+          "blank": 20,
+          "comment": 1,
+          "effective": 200,
+          "path": "videotag/src/videotag/ui/FolderTagDialog.java"
+        },
+        {
+          "total": 206,
+          "blank": 22,
+          "comment": 10,
+          "effective": 174,
+          "path": "videotag/src/videotag/ui/FolderTile.java"
+        },
+        {
+          "total": 195,
+          "blank": 7,
+          "comment": 5,
+          "effective": 183,
+          "path": "videotag/src/videotag/ui/Icons.java"
+        },
+        {
+          "total": 596,
+          "blank": 65,
+          "comment": 20,
+          "effective": 511,
+          "path": "videotag/src/videotag/ui/ImageChooser.java"
+        },
+        {
+          "total": 368,
+          "blank": 34,
+          "comment": 3,
+          "effective": 331,
+          "path": "videotag/src/videotag/ui/Inspector.java"
+        },
+        {
+          "total": 2426,
+          "blank": 217,
+          "comment": 89,
+          "effective": 2120,
+          "path": "videotag/src/videotag/ui/MainFrame.java"
+        },
+        {
+          "total": 646,
+          "blank": 54,
+          "comment": 10,
+          "effective": 582,
+          "path": "videotag/src/videotag/ui/ManageDialogs.java"
+        },
+        {
+          "total": 594,
+          "blank": 60,
+          "comment": 14,
+          "effective": 520,
+          "path": "videotag/src/videotag/ui/QuickTagDialog.java"
+        },
+        {
+          "total": 108,
+          "blank": 18,
+          "comment": 4,
+          "effective": 86,
+          "path": "videotag/src/videotag/ui/TagDrag.java"
+        },
+        {
+          "total": 349,
+          "blank": 36,
+          "comment": 7,
+          "effective": 306,
+          "path": "videotag/src/videotag/ui/TagManagePanel.java"
+        },
+        {
+          "total": 152,
+          "blank": 17,
+          "comment": 10,
+          "effective": 125,
+          "path": "videotag/src/videotag/ui/TagPalette.java"
+        },
+        {
+          "total": 160,
+          "blank": 14,
+          "comment": 3,
+          "effective": 143,
+          "path": "videotag/src/videotag/ui/Theme.java"
+        },
+        {
+          "total": 1753,
+          "blank": 197,
+          "comment": 60,
+          "effective": 1496,
+          "path": "videotag/src/videotag/ui/UiKit.java"
+        },
+        {
+          "total": 302,
+          "blank": 26,
+          "comment": 16,
+          "effective": 260,
+          "path": "videotag/src/videotag/ui/VideoCard.java"
+        }
+      ]
+    },
+    {
+      "key": "dev_tests",
+      "label": "开发测试程序 videotag/dev",
+      "path": "videotag/dev",
+      "summary": {
+        "files": 12,
+        "total": 2006,
+        "blank": 232,
+        "comment": 96,
+        "effective": 1678
+      },
+      "files": [
+        {
+          "total": 78,
+          "blank": 8,
+          "comment": 4,
+          "effective": 66,
+          "path": "videotag/dev/IconExport.java"
+        },
+        {
+          "total": 54,
+          "blank": 6,
+          "comment": 9,
+          "effective": 39,
+          "path": "videotag/dev/MergeData.java"
+        },
+        {
+          "total": 10,
+          "blank": 2,
+          "comment": 1,
+          "effective": 7,
+          "path": "videotag/dev/ProbeFfmpeg.java"
+        },
+        {
+          "total": 198,
+          "blank": 21,
+          "comment": 7,
+          "effective": 170,
+          "path": "videotag/dev/Shot2.java"
+        },
+        {
+          "total": 224,
+          "blank": 22,
+          "comment": 4,
+          "effective": 198,
+          "path": "videotag/dev/Shot4.java"
+        },
+        {
+          "total": 310,
+          "blank": 29,
+          "comment": 14,
+          "effective": 267,
+          "path": "videotag/dev/Shot5.java"
+        },
+        {
+          "total": 297,
+          "blank": 31,
+          "comment": 16,
+          "effective": 250,
+          "path": "videotag/dev/Shot6.java"
+        },
+        {
+          "total": 191,
+          "blank": 21,
+          "comment": 10,
+          "effective": 160,
+          "path": "videotag/dev/Shot7.java"
+        },
+        {
+          "total": 138,
+          "blank": 19,
+          "comment": 6,
+          "effective": 113,
+          "path": "videotag/dev/SyncTest.java"
+        },
+        {
+          "total": 138,
+          "blank": 16,
+          "comment": 5,
+          "effective": 117,
+          "path": "videotag/dev/SyncUiTest.java"
+        },
+        {
+          "total": 189,
+          "blank": 32,
+          "comment": 10,
+          "effective": 147,
+          "path": "videotag/dev/TagApplyTest.java"
+        },
+        {
+          "total": 179,
+          "blank": 25,
+          "comment": 10,
+          "effective": 144,
+          "path": "videotag/dev/TransferTest.java"
+        }
+      ]
+    },
+    {
+      "key": "diag",
+      "label": "诊断工具 diag",
+      "path": "diag",
+      "summary": {
+        "files": 1,
+        "total": 56,
+        "blank": 3,
+        "comment": 0,
+        "effective": 53
+      },
+      "files": [
+        {
+          "total": 56,
+          "blank": 3,
+          "comment": 0,
+          "effective": 53,
+          "path": "diag/Diag.java"
+        }
+      ]
+    },
+    {
+      "key": "tests_java",
+      "label": "JUnit 测试 tests/java",
+      "path": "tests/java",
+      "summary": {
+        "files": 9,
+        "total": 1210,
+        "blank": 148,
+        "comment": 8,
+        "effective": 1054
+      },
+      "files": [
+        {
+          "total": 141,
+          "blank": 18,
+          "comment": 1,
+          "effective": 122,
+          "path": "tests/java/videotag/model/ModelTest.java"
+        },
+        {
+          "total": 226,
+          "blank": 27,
+          "comment": 1,
+          "effective": 198,
+          "path": "tests/java/videotag/store/DataTransferTest.java"
+        },
+        {
+          "total": 101,
+          "blank": 12,
+          "comment": 1,
+          "effective": 88,
+          "path": "tests/java/videotag/store/JsonTest.java"
+        },
+        {
+          "total": 187,
+          "blank": 22,
+          "comment": 1,
+          "effective": 164,
+          "path": "tests/java/videotag/store/LibrarySyncTest.java"
+        },
+        {
+          "total": 70,
+          "blank": 11,
+          "comment": 1,
+          "effective": 58,
+          "path": "tests/java/videotag/store/ScannerTest.java"
+        },
+        {
+          "total": 211,
+          "blank": 19,
+          "comment": 1,
+          "effective": 191,
+          "path": "tests/java/videotag/store/StoreTest.java"
+        },
+        {
+          "total": 164,
+          "blank": 22,
+          "comment": 1,
+          "effective": 141,
+          "path": "tests/java/videotag/store/TagOpsTest.java"
+        },
+        {
+          "total": 85,
+          "blank": 12,
+          "comment": 1,
+          "effective": 72,
+          "path": "tests/java/videotag/store/VolumeUtilTest.java"
+        },
+        {
+          "total": 25,
+          "blank": 5,
+          "comment": 0,
+          "effective": 20,
+          "path": "tests/java/videotag/ui/ExplorerPathTest.java"
+        }
+      ]
+    },
+    {
+      "key": "tests_py",
+      "label": "pytest 测试 tests/*.py",
+      "path": "tests",
+      "summary": {
+        "files": 7,
+        "total": 555,
+        "blank": 101,
+        "comment": 1,
+        "effective": 453
+      },
+      "files": [
+        {
+          "total": 86,
+          "blank": 17,
+          "comment": 0,
+          "effective": 69,
+          "path": "tests/conftest.py"
+        },
+        {
+          "total": 218,
+          "blank": 30,
+          "comment": 0,
+          "effective": 188,
+          "path": "tests/test_audit_tools.py"
+        },
+        {
+          "total": 41,
+          "blank": 10,
+          "comment": 0,
+          "effective": 31,
+          "path": "tests/test_java_unit_suite.py"
+        },
+        {
+          "total": 92,
+          "blank": 18,
+          "comment": 0,
+          "effective": 74,
+          "path": "tests/test_repo_docs.py"
+        },
+        {
+          "total": 45,
+          "blank": 11,
+          "comment": 0,
+          "effective": 34,
+          "path": "tests/test_security_scan.py"
+        },
+        {
+          "total": 22,
+          "blank": 4,
+          "comment": 1,
+          "effective": 17,
+          "path": "tests/test_selftest_cli.py"
+        },
+        {
+          "total": 51,
+          "blank": 11,
+          "comment": 0,
+          "effective": 40,
+          "path": "tests/test_skill.py"
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "label": "仓库工具 tools/*.py",
+      "path": "tools",
+      "summary": {
+        "files": 4,
+        "total": 879,
+        "blank": 108,
+        "comment": 23,
+        "effective": 748
+      },
+      "files": [
+        {
+          "total": 256,
+          "blank": 28,
+          "comment": 8,
+          "effective": 220,
+          "path": "tools/check_refs.py"
+        },
+        {
+          "total": 85,
+          "blank": 17,
+          "comment": 1,
+          "effective": 67,
+          "path": "tools/coverage_gate.py"
+        },
+        {
+          "total": 143,
+          "blank": 15,
+          "comment": 3,
+          "effective": 125,
+          "path": "tools/repo_metrics.py"
+        },
+        {
+          "total": 395,
+          "blank": 48,
+          "comment": 11,
+          "effective": 336,
+          "path": "tools/security_scan.py"
+        }
+      ]
+    },
+    {
+      "key": "skills",
+      "label": "技能脚本 skills/**",
+      "path": "skills",
+      "summary": {
+        "files": 3,
+        "total": 448,
+        "blank": 71,
+        "comment": 12,
+        "effective": 365
+      },
+      "files": [
+        {
+          "total": 210,
+          "blank": 29,
+          "comment": 8,
+          "effective": 173,
+          "path": "skills/videotag-release/scripts/build-release.ps1"
+        },
+        {
+          "total": 97,
+          "blank": 17,
+          "comment": 2,
+          "effective": 78,
+          "path": "skills/videotag-release/scripts/capture-window.ps1"
+        },
+        {
+          "total": 141,
+          "blank": 25,
+          "comment": 2,
+          "effective": 114,
+          "path": "skills/videotag-release/scripts/verify-release.ps1"
+        }
+      ]
+    }
+  ]
+}

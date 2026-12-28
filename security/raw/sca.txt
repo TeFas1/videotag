@@ -1,0 +1,31 @@
+# SCA（依赖与供应链盘点） · 原始扫描输出
+scanner: tools/security_scan.py v1.0
+generated: 2026-12-21
+root: D:\project
+scope: videotag/src 导入、测试依赖、运行时资产、第三方组件
+files_scanned: 36
+findings: 11 INFO=11
+note: 运行时 Java 源文件 36 个，import 共 147 条，全部位于 java.* / javax.* / videotag.*（零第三方运行时依赖）。
+---
+[INFO] sca-build-manifest @ videotag
+  构建清单: 无（纯 javac + bat/ps1 脚本，无 Maven/Gradle/npm 运行时依赖）
+[INFO] sca-app-jar @ videotag/dist/VideoTag/app/VideoTag.jar
+  应用自身 jar VideoTag.jar (291543 B)，非第三方组件
+[INFO] sca-app-jar @ videotag/release/VideoTag-1.0.0/app/VideoTag.jar
+  应用自身 jar VideoTag.jar (291543 B)，非第三方组件
+[INFO] sca-test-jar @ tests/lib/junit-platform-console-standalone-1.10.2.jar
+  开发测试期 jar junit-platform-console-standalone-1.10.2.jar (2680679 B) sha256=a1de557821293ce903c213c694165fff532cf92081bac4238b9e05b35f04f43f
+[INFO] sca-test-jar @ tests/lib/org.jacoco.agent-0.8.12-runtime.jar
+  开发测试期 jar org.jacoco.agent-0.8.12-runtime.jar (302428 B) sha256=115e8e6e6593ca3a9892dfef695df4d487c706e59e71e64dc0ab95716ee02622
+[INFO] sca-test-jar @ tests/lib/org.jacoco.cli-0.8.12-nodeps.jar
+  开发测试期 jar org.jacoco.cli-0.8.12-nodeps.jar (586283 B) sha256=594c01125b84864a7fc5a9efab19b71b7de36b27346863f6d7cd0cd45400ceb0
+[INFO] sca-python-dev-dep @ requirements-dev.txt
+  pytest==9.2.0（仅测试/评审使用）
+[INFO] sca-python-dev-dep @ requirements-dev.txt
+  pytest-cov==7.1.0（仅测试/评审使用）
+[INFO] sca-python-dev-dep @ requirements-dev.txt
+  coverage==7.18.0（仅测试/评审使用）
+[INFO] sca-bundled-ffmpeg @ videotag/ffmpeg-master-latest-win64-gpl-shared
+  可选外部组件 ffmpeg（GPL 共享构建），可执行文件 3 个：bin/ffmpeg.exe, bin/ffplay.exe, bin/ffprobe.exe
+[INFO] sca-third-party-notices @ videotag/THIRD-PARTY-NOTICES.md
+  第三方声明文件存在：# 第三方组件声明（Third-Party Notices）

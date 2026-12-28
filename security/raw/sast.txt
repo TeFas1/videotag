@@ -1,0 +1,33 @@
+# SAST（静态代码扫描） · 原始扫描输出
+scanner: tools/security_scan.py v1.0
+generated: 2026-12-21
+root: D:\project
+scope: videotag/src、videotag/dev、videotag/*.bat、tools/、skills/、diag/Diag.java
+files_scanned: 58
+findings: 8 LOW=6 MEDIUM=2
+note: 规则集覆盖：命令执行/Runtime.exec/ProcessBuilder 参数与校验、反序列化、动态求值、ZIP、文件删除。
+---
+[LOW] sast-process-builder @ videotag/store/Thumbs.java:117
+  ProcessBuilder 调用（参数列表型），已人工复核
+  > Process p = new ProcessBuilder(cmd, "-version").redirectErrorStream(true).start();
+[LOW] sast-process-builder @ videotag/store/Thumbs.java:191
+  ProcessBuilder 调用（参数列表型），已人工复核
+  > ProcessBuilder pb = new ProcessBuilder(ffmpeg(),
+[MEDIUM] sast-process-shell-guarded @ videotag/store/VolumeUtil.java:84
+  ProcessBuilder 调用 cmd /c vol：已由卷根白名单 ^[A-Za-z]:\\?$ 前置校验，不合法不启动进程
+  > ProcessBuilder pb = new ProcessBuilder("cmd", "/c", "vol", letter);
+[MEDIUM] sast-process-explorer-guarded @ videotag/ui/MainFrame.java:1850
+  ProcessBuilder 调用 explorer.exe /select,：路径经控制字符/引号校验并加引号
+  > new ProcessBuilder("explorer.exe", "/select,\"" + path + "\"").start();
+[LOW] sast-file-delete @ videotag/ui/ManageDialogs.java:560
+  文件删除调用，需确认仅删除应用自管文件并二次确认
+  > Files.deleteIfExists(p);
+[LOW] sast-file-delete @ SyncTest.java:41
+  文件删除调用，需确认仅删除应用自管文件并二次确认
+  > Files.delete(root.resolve("B/gone.mp4"));
+[LOW] sast-file-delete @ SyncUiTest.java:85
+  文件删除调用，需确认仅删除应用自管文件并二次确认
+  > Files.deleteIfExists(delSrc.toPath());
+[LOW] sast-dynamic-class @ diag/Diag.java:43
+  动态类加载/脚本引擎，需人工确认无外部输入
+  > Class<?> c = Class.forName("videotag.ui.Theme");

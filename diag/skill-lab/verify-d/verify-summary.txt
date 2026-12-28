@@ -1,0 +1,10 @@
+== VideoTag 冷启动验收 2026-12-21 10:24:58 ==
+[OK]   压缩包存在 -> VideoTag-1.0.0-win64.zip (126.19 MB)
+[OK]   解压成功 -> C:\Users\lqr\AppData\Local\Temp\videotag-verify-f706c43f
+[OK]   包含 VideoTag.exe -> C:\Users\lqr\AppData\Local\Temp\videotag-verify-f706c43f\VideoTag-1.0.0\VideoTag.exe
+[OK]   不包含 data 目录（避免泄漏本机数据）
+已启动 VideoTag.exe，等待主窗口 ...
+[OK]   主窗口已创建并截图 -> 截图已保存: D:\project\diag\skill-lab\verify-d\fig2-coldstart-result.png (2190x1380)
+[OK]   截图文件非空 -> 899207 bytes
+
+耗时: 10.3s  退出码: 0

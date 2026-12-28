@@ -1,0 +1,117 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+JaCoCo Coverage Report,videotag.model,AppData,7,414,16,40,1,62,16,28,0,16
+JaCoCo Coverage Report,videotag.model,Tag,2,54,1,1,0,14,1,4,0,4
+JaCoCo Coverage Report,videotag.model,Library,0,48,0,0,0,12,0,2,0,2
+JaCoCo Coverage Report,videotag.model,Settings,0,27,0,0,0,9,0,1,0,1
+JaCoCo Coverage Report,videotag.model,CollectionDef,0,58,0,0,0,13,0,2,0,2
+JaCoCo Coverage Report,videotag.model,VideoItem,4,122,8,16,0,22,7,13,0,8
+JaCoCo Coverage Report,videotag.model,FolderTagRule,4,86,5,7,0,20,4,5,0,3
+JaCoCo Coverage Report,videotag.store,Json,97,918,31,137,18,174,30,85,1,22
+JaCoCo Coverage Report,videotag.store,Store,129,1181,30,52,21,184,23,34,0,16
+JaCoCo Coverage Report,videotag.store,LibrarySync,20,870,20,96,2,156,20,52,0,14
+JaCoCo Coverage Report,videotag.store,Scanner,3,139,1,11,1,14,1,10,0,5
+JaCoCo Coverage Report,videotag.store,TagOps,3,231,6,66,0,42,6,36,0,6
+JaCoCo Coverage Report,videotag.store,Thumbs,633,0,74,0,134,0,55,0,18,0
+JaCoCo Coverage Report,videotag.store,DataTransfer,102,930,64,104,7,162,59,38,0,13
+JaCoCo Coverage Report,videotag.store,LibraryService,347,0,60,0,67,0,46,0,16,0
+JaCoCo Coverage Report,videotag.store,VolumeUtil,39,303,10,32,11,58,10,22,0,11
+JaCoCo Coverage Report,videotag.store,DataTransfer.Report,0,70,2,2,0,9,2,2,0,2
+JaCoCo Coverage Report,videotag.store,Scanner.new SimpleFileVisitor() {...},4,57,2,14,1,9,3,9,1,3
+JaCoCo Coverage Report,videotag.ui,UiKit.Spacer,23,0,0,0,6,0,3,0,3,0
+JaCoCo Coverage Report,videotag.ui,FolderPopup.FolderRow,270,0,20,0,49,0,17,0,7,0
+JaCoCo Coverage Report,videotag.ui,UiKit.new FileFilter() {...},31,0,8,0,5,0,7,0,3,0
+JaCoCo Coverage Report,videotag.ui,UiKit.new FileFilter() {...},31,0,8,0,5,0,7,0,3,0
+JaCoCo Coverage Report,videotag.ui,UiKit.new JButton() {...},60,0,2,0,11,0,3,0,2,0
+JaCoCo Coverage Report,videotag.ui,UiKit.new MouseAdapter() {...},37,0,2,0,9,0,4,0,3,0
+JaCoCo Coverage Report,videotag.ui,QuickTagDialog,1500,0,60,0,290,0,64,0,34,0
+JaCoCo Coverage Report,videotag.ui,FolderPopup,726,0,66,0,154,0,50,0,17,0
+JaCoCo Coverage Report,videotag.ui,TagDrag.1.new Transferable() {...},29,0,2,0,5,0,5,0,4,0
+JaCoCo Coverage Report,videotag.ui,BackgroundPanel,247,0,10,0,43,0,9,0,4,0
+JaCoCo Coverage Report,videotag.ui,UiKit.EllipsisLabel,93,0,4,0,23,0,7,0,5,0
+JaCoCo Coverage Report,videotag.ui,UiKit.Chip,224,0,10,0,37,0,12,0,7,0
+JaCoCo Coverage Report,videotag.ui,FolderChooser.FolderRow,217,0,18,0,39,0,15,0,6,0
+JaCoCo Coverage Report,videotag.ui,VideoCard.new MouseMotionAdapter() {...},44,0,8,0,8,0,6,0,2,0
+JaCoCo Coverage Report,videotag.ui,UiKit.Pill,90,0,2,0,18,0,4,0,3,0
+JaCoCo Coverage Report,videotag.ui,VideoCard.new MouseAdapter() {...},93,0,10,0,20,0,11,0,6,0
+JaCoCo Coverage Report,videotag.ui,ImageChooser.Preview,151,0,6,0,31,0,6,0,3,0
+JaCoCo Coverage Report,videotag.ui,ImageChooser.new AbstractAction() {...},20,0,2,0,5,0,3,0,2,0
+JaCoCo Coverage Report,videotag.ui,FolderTagDialog,998,0,74,0,163,0,50,0,13,0
+JaCoCo Coverage Report,videotag.ui,UiKit.MiniSlider.new MouseAdapter() {...},31,0,2,0,8,0,5,0,4,0
+JaCoCo Coverage Report,videotag.ui,QuickTagDialog.Preview.new MouseAdapter() {...},35,0,0,0,9,0,4,0,4,0
+JaCoCo Coverage Report,videotag.ui,ImageChooser.PicTile,453,0,36,0,81,0,24,0,6,0
+JaCoCo Coverage Report,videotag.ui,QuickTagDialog.QueueRow.new MouseAdapter() {...},35,0,0,0,9,0,4,0,4,0
+JaCoCo Coverage Report,videotag.ui,MainFrame.new SwingWorker() {...},305,0,30,0,56,0,19,0,4,0
+JaCoCo Coverage Report,videotag.ui,TagDrag.Payload,47,0,4,0,11,0,6,0,4,0
+JaCoCo Coverage Report,videotag.ui,MainFrame.new SwingWorker() {...},157,0,12,0,33,0,9,0,3,0
+JaCoCo Coverage Report,videotag.ui,UiKit.DarkDialog.new WindowAdapter() {...},11,0,0,0,3,0,2,0,2,0
+JaCoCo Coverage Report,videotag.ui,UiKit.ClipViewport,27,0,4,0,8,0,3,0,1,0
+JaCoCo Coverage Report,videotag.ui,UiKit.DarkDialog.new MouseAdapter() {...},12,0,0,0,3,0,2,0,2,0
+JaCoCo Coverage Report,videotag.ui,UiKit.WrapPanel,370,0,34,0,67,0,32,0,15,0
+JaCoCo Coverage Report,videotag.ui,UiKit.DarkDialog.new MouseMotionAdapter() {...},31,0,2,0,5,0,3,0,2,0
+JaCoCo Coverage Report,videotag.ui,FolderChooser.FolderRow.new MouseAdapter() {...},50,0,4,0,11,0,6,0,4,0
+JaCoCo Coverage Report,videotag.ui,FolderTile,480,0,20,0,86,0,19,0,9,0
+JaCoCo Coverage Report,videotag.ui,FolderTile.new MouseAdapter() {...},95,0,10,0,22,0,11,0,6,0
+JaCoCo Coverage Report,videotag.ui,FolderTile.new MouseMotionAdapter() {...},48,0,8,0,9,0,6,0,2,0
+JaCoCo Coverage Report,videotag.ui,TagPalette,464,0,32,0,88,0,30,0,14,0
+JaCoCo Coverage Report,videotag.ui,UiKit.DarkDialog,369,0,28,0,67,0,24,0,10,0
+JaCoCo Coverage Report,videotag.ui,UiKit.NavItem.new MouseAdapter() {...},46,0,4,0,13,0,8,0,6,0
+JaCoCo Coverage Report,videotag.ui,UiKit.NavItem.new DropTargetAdapter() {...},85,0,8,0,30,0,9,0,5,0
+JaCoCo Coverage Report,videotag.ui,UiKit.RoundedPanel,123,0,6,0,33,0,9,0,6,0
+JaCoCo Coverage Report,videotag.ui,MainFrame.ScanBusy,23,0,0,0,10,0,4,0,4,0
+JaCoCo Coverage Report,videotag.ui,TagManagePanel,1268,0,60,0,247,0,52,0,22,0
+JaCoCo Coverage Report,videotag.ui,UiKit.SectionTitle,52,0,0,0,14,0,4,0,4,0
+JaCoCo Coverage Report,videotag.ui,TagDrag.new TransferHandler() {...},23,0,2,0,5,0,4,0,3,0
+JaCoCo Coverage Report,videotag.ui,FileBrowserPanel.FolderTile.new MouseAdapter() {...},22,0,0,0,7,0,3,0,3,0
+JaCoCo Coverage Report,videotag.ui,UiKit.FillPanel,23,0,0,0,8,0,6,0,6,0
+JaCoCo Coverage Report,videotag.ui,FileBrowserPanel.FolderTile,280,0,4,0,47,0,5,0,3,0
+JaCoCo Coverage Report,videotag.ui,UiKit.DarkField,149,0,6,0,29,0,6,0,3,0
+JaCoCo Coverage Report,videotag.ui,UiKit.MiniSlider,284,0,10,0,48,0,11,0,6,0
+JaCoCo Coverage Report,videotag.ui,UiKit.ClipHost,34,0,4,0,11,0,4,0,2,0
+JaCoCo Coverage Report,videotag.ui,VideoCard,1082,0,72,0,153,0,48,0,12,0
+JaCoCo Coverage Report,videotag.ui,UiKit.DarkArea,69,0,0,0,18,0,2,0,2,0
+JaCoCo Coverage Report,videotag.ui,UiKit.Form,151,0,4,0,32,0,7,0,5,0
+JaCoCo Coverage Report,videotag.ui,Icons,1522,0,31,0,136,0,27,0,2,0
+JaCoCo Coverage Report,videotag.ui,Inspector.ThumbBox,186,0,6,0,25,0,5,0,2,0
+JaCoCo Coverage Report,videotag.ui,UiKit.ScrollColumn,29,0,0,0,9,0,6,0,6,0
+JaCoCo Coverage Report,videotag.ui,UiKit.ThinScrollBarUI,101,0,6,0,21,0,9,0,6,0
+JaCoCo Coverage Report,videotag.ui,QuickTagDialog.Preview,252,0,12,0,38,0,10,0,4,0
+JaCoCo Coverage Report,videotag.ui,MainFrame.new JComponent() {...},60,0,2,0,9,0,3,0,2,0
+JaCoCo Coverage Report,videotag.ui,MainFrame.new DocumentListener() {...},21,0,0,0,7,0,4,0,4,0
+JaCoCo Coverage Report,videotag.ui,MainFrame.new JPanel() {...},54,0,0,0,11,0,2,0,2,0
+JaCoCo Coverage Report,videotag.ui,FolderPopup.FolderRow.new MouseAdapter() {...},43,0,6,0,10,0,7,0,4,0
+JaCoCo Coverage Report,videotag.ui,ImageChooser,1376,0,98,0,244,0,83,0,34,0
+JaCoCo Coverage Report,videotag.ui,MainFrame.new ComponentAdapter() {...},15,0,2,0,3,0,3,0,2,0
+JaCoCo Coverage Report,videotag.ui,MainFrame.new MouseAdapter() {...},61,0,2,0,10,0,4,0,3,0
+JaCoCo Coverage Report,videotag.ui,MainFrame.new JComponent() {...},57,0,2,0,10,0,3,0,2,0
+JaCoCo Coverage Report,videotag.ui,MainFrame.new MouseAdapter() {...},82,0,10,0,19,0,10,0,5,0
+JaCoCo Coverage Report,videotag.ui,MainFrame.new JComponent() {...},40,0,0,0,7,0,2,0,2,0
+JaCoCo Coverage Report,videotag.ui,MainFrame.new WindowAdapter() {...},10,0,0,0,3,0,2,0,2,0
+JaCoCo Coverage Report,videotag.ui,FolderChooser,1307,0,146,0,246,0,107,0,34,0
+JaCoCo Coverage Report,videotag.ui,UiKit.1.new MouseAdapter() {...},22,0,0,0,7,0,3,0,3,0
+JaCoCo Coverage Report,videotag.ui,Inspector.new MouseAdapter() {...},14,0,0,0,3,0,2,0,2,0
+JaCoCo Coverage Report,videotag.ui,Inspector.new FocusAdapter() {...},30,0,2,0,5,0,3,0,2,0
+JaCoCo Coverage Report,videotag.ui,Inspector.new MouseAdapter() {...},17,0,0,0,4,0,2,0,2,0
+JaCoCo Coverage Report,videotag.ui,UiKit,1052,0,58,0,229,0,76,0,47,0
+JaCoCo Coverage Report,videotag.ui,FileBrowserPanel,2062,0,212,0,404,0,161,0,55,0
+JaCoCo Coverage Report,videotag.ui,UiKit.NavItem,347,0,26,0,65,0,23,0,10,0
+JaCoCo Coverage Report,videotag.ui,FileBrowserPanel.new AbstractAction() {...},28,0,6,0,6,0,5,0,2,0
+JaCoCo Coverage Report,videotag.ui,FileBrowserPanel.new JPanel() {...},52,0,0,0,11,0,2,0,2,0
+JaCoCo Coverage Report,videotag.ui,FileBrowserPanel.new ComponentAdapter() {...},11,0,0,0,3,0,2,0,2,0
+JaCoCo Coverage Report,videotag.ui,FileBrowserPanel.new JPanel() {...},54,0,0,0,11,0,2,0,2,0
+JaCoCo Coverage Report,videotag.ui,ManageDialogs.new MouseAdapter() {...},43,0,2,0,7,0,3,0,2,0
+JaCoCo Coverage Report,videotag.ui,Inspector,1138,0,58,0,213,0,50,0,21,0
+JaCoCo Coverage Report,videotag.ui,UiKit.Chip.new MouseAdapter() {...},32,0,2,0,9,0,5,0,4,0
+JaCoCo Coverage Report,videotag.ui,UiKit.FlatButton,327,0,28,0,63,0,23,0,9,0
+JaCoCo Coverage Report,videotag.ui,MainFrame,7579,40,900,12,1449,6,643,8,193,2
+JaCoCo Coverage Report,videotag.ui,QuickTagDialog.new AbstractAction() {...},20,0,2,0,5,0,3,0,2,0
+JaCoCo Coverage Report,videotag.ui,ManageDialogs,2533,0,130,0,488,0,112,0,47,0
+JaCoCo Coverage Report,videotag.ui,QuickTagDialog.new MouseAdapter() {...},33,0,2,0,7,0,4,0,3,0
+JaCoCo Coverage Report,videotag.ui,UiKit.WrapLayout,301,0,26,0,57,0,20,0,7,0
+JaCoCo Coverage Report,videotag.ui,FolderPopup.new JPanel() {...},56,0,0,0,9,0,2,0,2,0
+JaCoCo Coverage Report,videotag.ui,QuickTagDialog.QueueRow,230,0,10,0,38,0,7,0,2,0
+JaCoCo Coverage Report,videotag.ui,TagDrag,56,0,10,0,12,0,10,0,5,0
+JaCoCo Coverage Report,videotag.ui,ImageChooser.PicTile.new MouseAdapter() {...},68,0,8,0,14,0,8,0,4,0
+JaCoCo Coverage Report,videotag.ui,Theme,545,0,17,0,104,0,18,0,9,0
+JaCoCo Coverage Report,videotag,Main.new EventQueue() {...},11,0,0,0,6,0,2,0,2,0
+JaCoCo Coverage Report,videotag,Main,185,0,14,0,46,0,14,0,7,0
+JaCoCo Coverage Report,videotag,SelfTest,656,0,46,0,115,0,32,0,9,0

@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="JUnit Jupiter" tests="57" skipped="0" failures="0" errors="0" time="0.744" hostname="LAPTOP-MK1PD2OA" timestamp="2026-12-23T11:19:57">
+<properties>
+<property name="file.encoding" value="UTF-8"/>
+<property name="file.separator" value="\"/>
+<property name="java.class.path" value="D:\project\tests\lib\junit-platform-console-standalone-1.10.2.jar"/>
+<property name="java.class.version" value="65.0"/>
+<property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+<property name="java.io.tmpdir" value="C:\Users\lqr\AppData\Local\Temp\"/>
+<property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;D:\codebuddy\CodeBuddy CN\resources\app\extensions\genie\harness\node_modules\@tencent-ai\agent-harness-win32-x64\bin\vendor\sandbox-center-runtime-kit\shim\safe-bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;D:\Windows Kits\10\Windows Performance Toolkit\;E:\Git\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;E:\ffmpeg\ffmpeg-master-latest-win64-gpl-shared\bin;C:\Users\lqr\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\lqr\AppData\Local\Programs\Python\Python313\;C:\Users\lqr\AppData\Local\Microsoft\WindowsApps;E:\zip\;C:\Users\lqr\.dotnet\tools;;E:\VS CODE\Microsoft VS Code\bin;E:\VS CODE\Microsoft VS Code\bin\copilot-shim;G:\codebuddy\CodeBuddy CN\bin;."/>
+<property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+<property name="java.runtime.version" value="21.0.3+7-LTS-152"/>
+<property name="java.specification.name" value="Java Platform API Specification"/>
+<property name="java.specification.vendor" value="Oracle Corporation"/>
+<property name="java.specification.version" value="21"/>
+<property name="java.vendor" value="Oracle Corporation"/>
+<property name="java.vendor.url" value="https://java.oracle.com/"/>
+<property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+<property name="java.version" value="21.0.3"/>
+<property name="java.version.date" value="2024-04-16"/>
+<property name="java.vm.compressedOopsMode" value="Zero based"/>
+<property name="java.vm.info" value="mixed mode, sharing"/>
+<property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+<property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+<property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+<property name="java.vm.specification.version" value="21"/>
+<property name="java.vm.vendor" value="Oracle Corporation"/>
+<property name="java.vm.version" value="21.0.3+7-LTS-152"/>
+<property name="jdk.debug" value="release"/>
+<property name="line.separator" value="
+"/>
+<property name="native.encoding" value="GBK"/>
+<property name="os.arch" value="amd64"/>
+<property name="os.name" value="Windows 11"/>
+<property name="os.version" value="10.0"/>
+<property name="path.separator" value=";"/>
+<property name="stderr.encoding" value="GBK"/>
+<property name="stdout.encoding" value="GBK"/>
+<property name="sun.arch.data.model" value="64"/>
+<property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+<property name="sun.cpu.endian" value="little"/>
+<property name="sun.cpu.isalist" value="amd64"/>
+<property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+<property name="sun.java.command" value="D:\project\tests\lib\junit-platform-console-standalone-1.10.2.jar execute --class-path D:\project\videotag\out;D:\project\tests\build\classes --scan-class-path --reports-dir D:\project\tests\reports\junit --details=summary"/>
+<property name="sun.java.launcher" value="SUN_STANDARD"/>
+<property name="sun.jnu.encoding" value="GBK"/>
+<property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+<property name="sun.os.patch.level" value=""/>
+<property name="user.country" value="CN"/>
+<property name="user.dir" value="G:\project"/>
+<property name="user.home" value="C:\Users\lqr"/>
+<property name="user.language" value="zh"/>
+<property name="user.name" value="lqr"/>
+<property name="user.script" value=""/>
+<property name="user.timezone" value="Asia/Shanghai"/>
+<property name="user.variant" value=""/>
+</properties>
+<testcase name="legacyFileWithMissingFieldsLoadsEmptyRules()" classname="videotag.store.DataTransferTest" time="0.004">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.DataTransferTest]/[method:legacyFileWithMissingFieldsLoadsEmptyRules()]
+display-name: legacyFileWithMissingFieldsLoadsEmptyRules()
+]]></system-out>
+</testcase>
+<testcase name="serialRejectsNullEmptyAndNonDriveRootsWithoutSpawning()" classname="videotag.store.VolumeUtilTest" time="0.006">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.VolumeUtilTest]/[method:serialRejectsNullEmptyAndNonDriveRootsWithoutSpawning()]
+display-name: serialRejectsNullEmptyAndNonDriveRootsWithoutSpawning()
+]]></system-out>
+</testcase>
+<testcase name="applyFolderRulesReturnsZeroForNullInputsOrNoRules()" classname="videotag.store.TagOpsTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.TagOpsTest]/[method:applyFolderRulesReturnsZeroForNullInputsOrNoRules()]
+display-name: applyFolderRulesReturnsZeroForNullInputsOrNoRules()
+]]></system-out>
+</testcase>
+<testcase name="relativeProducesForwardSlashPathAndResolveRebuildsIt()" classname="videotag.store.VolumeUtilTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.VolumeUtilTest]/[method:relativeProducesForwardSlashPathAndResolveRebuildsIt()]
+display-name: relativeProducesForwardSlashPathAndResolveRebuildsIt()
+]]></system-out>
+</testcase>
+<testcase name="folderRuleWithoutSubfoldersOnlyMatchesOwnDirectory()" classname="videotag.store.TagOpsTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.TagOpsTest]/[method:folderRuleWithoutSubfoldersOnlyMatchesOwnDirectory()]
+display-name: folderRuleWithoutSubfoldersOnlyMatchesOwnDirectory()
+]]></system-out>
+</testcase>
+<testcase name="applyTreatsEmptyStringsAsNoChangeAndIgnoresNulls()" classname="videotag.store.TagOpsTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.TagOpsTest]/[method:applyTreatsEmptyStringsAsNoChangeAndIgnoresNulls()]
+display-name: applyTreatsEmptyStringsAsNoChangeAndIgnoresNulls()
+]]></system-out>
+</testcase>
+<testcase name="IOExceptionPropagatesWhenDirectoryCannotBeCreated()" classname="videotag.store.StoreTest" time="0.005">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.StoreTest]/[method:IOExceptionPropagatesWhenDirectoryCannotBeCreated()]
+display-name: IOExceptionPropagatesWhenDirectoryCannotBeCreated()
+]]></system-out>
+</testcase>
+<testcase name="mergeKeepsLocalConflictsAndUnionsRemoteTags()" classname="videotag.store.DataTransferTest" time="0.008">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.DataTransferTest]/[method:mergeKeepsLocalConflictsAndUnionsRemoteTags()]
+display-name: mergeKeepsLocalConflictsAndUnionsRemoteTags()
+]]></system-out>
+</testcase>
+<testcase name="secondSaveCreatesBackupWithPreviousContent()" classname="videotag.store.StoreTest" time="0.019">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.StoreTest]/[method:secondSaveCreatesBackupWithPreviousContent()]
+display-name: secondSaveCreatesBackupWithPreviousContent()
+]]></system-out>
+</testcase>
+<testcase name="ensureDefaultsFillsTagsAndDropsUntouchedLegacyAuthorCollection()" classname="videotag.model.ModelTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.model.ModelTest]/[method:ensureDefaultsFillsTagsAndDropsUntouchedLegacyAuthorCollection()]
+display-name: ensureDefaultsFillsTagsAndDropsUntouchedLegacyAuthorCollection()
+]]></system-out>
+</testcase>
+<testcase name="scanHandlesMissingOrNonDirectoryRoot()" classname="videotag.store.ScannerTest" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.ScannerTest]/[method:scanHandlesMissingOrNonDirectoryRoot()]
+display-name: scanHandlesMissingOrNonDirectoryRoot()
+]]></system-out>
+</testcase>
+<testcase name="exportThenReadAndReplaceKeepsLocalSettingsAndRebuildsIndex()" classname="videotag.store.DataTransferTest" time="0.013">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.DataTransferTest]/[method:exportThenReadAndReplaceKeepsLocalSettingsAndRebuildsIndex()]
+display-name: exportThenReadAndReplaceKeepsLocalSettingsAndRebuildsIndex()
+]]></system-out>
+</testcase>
+<testcase name="appDirHonoursSystemPropertyAndRestores()" classname="videotag.store.StoreTest" time="0.004">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.StoreTest]/[method:appDirHonoursSystemPropertyAndRestores()]
+display-name: appDirHonoursSystemPropertyAndRestores()
+]]></system-out>
+</testcase>
+<testcase name="samePathWithChangedSizeKeepsRecordAndUpdatesSize()" classname="videotag.store.LibrarySyncTest" time="0.011">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.LibrarySyncTest]/[method:samePathWithChangedSizeKeepsRecordAndUpdatesSize()]
+display-name: samePathWithChangedSizeKeepsRecordAndUpdatesSize()
+]]></system-out>
+</testcase>
+<testcase name="uniqueSizeFallbackClaimsWhenNameChangedAndSizeUnique()" classname="videotag.store.LibrarySyncTest" time="0.012">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.LibrarySyncTest]/[method:uniqueSizeFallbackClaimsWhenNameChangedAndSizeUnique()]
+display-name: uniqueSizeFallbackClaimsWhenNameChangedAndSizeUnique()
+]]></system-out>
+</testcase>
+<testcase name="readMarkerReturnsNullForBlankOrMissingContent()" classname="videotag.store.VolumeUtilTest" time="0.006">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.VolumeUtilTest]/[method:readMarkerReturnsNullForBlankOrMissingContent()]
+display-name: readMarkerReturnsNullForBlankOrMissingContent()
+]]></system-out>
+</testcase>
+<testcase name="rejectsNullEmptyQuotesAndControlCharacters()" classname="videotag.ui.ExplorerPathTest" time="0.121">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.ui.ExplorerPathTest]/[method:rejectsNullEmptyQuotesAndControlCharacters()]
+display-name: rejectsNullEmptyQuotesAndControlCharacters()
+]]></system-out>
+</testcase>
+<testcase name="fallsBackToBackupWhenMainFileCorrupt()" classname="videotag.store.StoreTest" time="0.012">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.StoreTest]/[method:fallsBackToBackupWhenMainFileCorrupt()]
+display-name: fallsBackToBackupWhenMainFileCorrupt()
+]]></system-out>
+</testcase>
+<testcase name="applyInitialisesMissingLevel3List()" classname="videotag.store.TagOpsTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.TagOpsTest]/[method:applyInitialisesMissingLevel3List()]
+display-name: applyInitialisesMissingLevel3List()
+]]></system-out>
+</testcase>
+<testcase name="parsesEmptyContainers()" classname="videotag.store.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.JsonTest]/[method:parsesEmptyContainers()]
+display-name: parsesEmptyContainers()
+]]></system-out>
+</testcase>
+<testcase name="mergeSkipsInvalidNamesLibrariesAndVideos()" classname="videotag.store.DataTransferTest" time="0.059">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.DataTransferTest]/[method:mergeSkipsInvalidNamesLibrariesAndVideos()]
+display-name: mergeSkipsInvalidNamesLibrariesAndVideos()
+]]></system-out>
+</testcase>
+<testcase name="applyAllReturnsCountAndSkipsNullEntries()" classname="videotag.store.TagOpsTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.TagOpsTest]/[method:applyAllReturnsCountAndSkipsNullEntries()]
+display-name: applyAllReturnsCountAndSkipsNullEntries()
+]]></system-out>
+</testcase>
+<testcase name="applyCollectionAppliesSelectedLevel1And2AndAppendsLevel3()" classname="videotag.store.TagOpsTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.TagOpsTest]/[method:applyCollectionAppliesSelectedLevel1And2AndAppendsLevel3()]
+display-name: applyCollectionAppliesSelectedLevel1And2AndAppendsLevel3()
+]]></system-out>
+</testcase>
+<testcase name="rejectsMalformedJson()" classname="videotag.store.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.JsonTest]/[method:rejectsMalformedJson()]
+display-name: rejectsMalformedJson()
+]]></system-out>
+</testcase>
+<testcase name="listRootsReturnsExistingDirectories()" classname="videotag.store.VolumeUtilTest" time="0.007">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.VolumeUtilTest]/[method:listRootsReturnsExistingDirectories()]
+display-name: listRootsReturnsExistingDirectories()
+]]></system-out>
+</testcase>
+<testcase name="renameWithinSameDirectoryUpdatesPathAndKeepsTag()" classname="videotag.store.LibrarySyncTest" time="0.012">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.LibrarySyncTest]/[method:renameWithinSameDirectoryUpdatesPathAndKeepsTag()]
+display-name: renameWithinSameDirectoryUpdatesPathAndKeepsTag()
+]]></system-out>
+</testcase>
+<testcase name="helperAccessorsReturnDefaultsOnMissingOrWrongType()" classname="videotag.store.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.JsonTest]/[method:helperAccessorsReturnDefaultsOnMissingOrWrongType()]
+display-name: helperAccessorsReturnDefaultsOnMissingOrWrongType()
+]]></system-out>
+</testcase>
+<testcase name="prettyAndCompactModesDifferButParseEqual()" classname="videotag.store.JsonTest" time="0.003">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.JsonTest]/[method:prettyAndCompactModesDifferButParseEqual()]
+display-name: prettyAndCompactModesDifferButParseEqual()
+]]></system-out>
+</testcase>
+<testcase name="serialDoesNotThrowForValidDriveLetters()" classname="videotag.store.VolumeUtilTest" time="0.125">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.VolumeUtilTest]/[method:serialDoesNotThrowForValidDriveLetters()]
+display-name: serialDoesNotThrowForValidDriveLetters()
+]]></system-out>
+</testcase>
+<testcase name="emptyScanNeverDeletesRecords()" classname="videotag.store.LibrarySyncTest" time="0.006">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.LibrarySyncTest]/[method:emptyScanNeverDeletesRecords()]
+display-name: emptyScanNeverDeletesRecords()
+]]></system-out>
+</testcase>
+<testcase name="folderTagRuleCopyIsDeepAndHasAnyTagDetectsAllLevels()" classname="videotag.model.ModelTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.model.ModelTest]/[method:folderTagRuleCopyIsDeepAndHasAnyTagDetectsAllLevels()]
+display-name: folderTagRuleCopyIsDeepAndHasAnyTagDetectsAllLevels()
+]]></system-out>
+</testcase>
+<testcase name="acceptsNormalAbsolutePaths()" classname="videotag.ui.ExplorerPathTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.ui.ExplorerPathTest]/[method:acceptsNormalAbsolutePaths()]
+display-name: acceptsNormalAbsolutePaths()
+]]></system-out>
+</testcase>
+<testcase name="readDoesNotModifySourceFile()" classname="videotag.store.DataTransferTest" time="0.015">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.DataTransferTest]/[method:readDoesNotModifySourceFile()]
+display-name: readDoesNotModifySourceFile()
+]]></system-out>
+</testcase>
+<testcase name="loadsDefaultsWhenFileMissingAndReadOnlyDoesNotWrite()" classname="videotag.store.StoreTest" time="0.012">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.StoreTest]/[method:loadsDefaultsWhenFileMissingAndReadOnlyDoesNotWrite()]
+display-name: loadsDefaultsWhenFileMissingAndReadOnlyDoesNotWrite()
+]]></system-out>
+</testcase>
+<testcase name="tagLibraryAndSettingsConstructorsSetFields()" classname="videotag.model.ModelTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.model.ModelTest]/[method:tagLibraryAndSettingsConstructorsSetFields()]
+display-name: tagLibraryAndSettingsConstructorsSetFields()
+]]></system-out>
+</testcase>
+<testcase name="legacyJsonWithoutNewFieldsUsesDefaults()" classname="videotag.store.StoreTest" time="0.005">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.StoreTest]/[method:legacyJsonWithoutNewFieldsUsesDefaults()]
+display-name: legacyJsonWithoutNewFieldsUsesDefaults()
+]]></system-out>
+</testcase>
+<testcase name="applyReplacesLevel1And2ButKeepsNullUnchanged()" classname="videotag.store.TagOpsTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.TagOpsTest]/[method:applyReplacesLevel1And2ButKeepsNullUnchanged()]
+display-name: applyReplacesLevel1And2ButKeepsNullUnchanged()
+]]></system-out>
+</testcase>
+<testcase name="detectsAddedMovedAndDeletedWhileKeepingTags()" classname="videotag.store.LibrarySyncTest" time="0.024">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.LibrarySyncTest]/[method:detectsAddedMovedAndDeletedWhileKeepingTags()]
+display-name: detectsAddedMovedAndDeletedWhileKeepingTags()
+]]></system-out>
+</testcase>
+<testcase name="folderRuleMatchesExactSubfoldersAndNormalisedSeparators()" classname="videotag.store.TagOpsTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.TagOpsTest]/[method:folderRuleMatchesExactSubfoldersAndNormalisedSeparators()]
+display-name: folderRuleMatchesExactSubfoldersAndNormalisedSeparators()
+]]></system-out>
+</testcase>
+<testcase name="writeAndParseRoundTripEscapes()" classname="videotag.store.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.JsonTest]/[method:writeAndParseRoundTripEscapes()]
+display-name: writeAndParseRoundTripEscapes()
+]]></system-out>
+</testcase>
+<testcase name="applyFolderRulesHonoursScopeExpiryOldDirAndLibrary()" classname="videotag.store.TagOpsTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.TagOpsTest]/[method:applyFolderRulesHonoursScopeExpiryOldDirAndLibrary()]
+display-name: applyFolderRulesHonoursScopeExpiryOldDirAndLibrary()
+]]></system-out>
+</testcase>
+<testcase name="clampsGridColumnsIntoAllowedRange()" classname="videotag.store.StoreTest" time="0.006">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.StoreTest]/[method:clampsGridColumnsIntoAllowedRange()]
+display-name: clampsGridColumnsIntoAllowedRange()
+]]></system-out>
+</testcase>
+<testcase name="videoItemDerivesNameDirectoryExtensionAndTags()" classname="videotag.model.ModelTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.model.ModelTest]/[method:videoItemDerivesNameDirectoryExtensionAndTags()]
+display-name: videoItemDerivesNameDirectoryExtensionAndTags()
+]]></system-out>
+</testcase>
+<testcase name="emptyCatalogVersionDefaultsToOne()" classname="videotag.store.StoreTest" time="0.007">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.StoreTest]/[method:emptyCatalogVersionDefaultsToOne()]
+display-name: emptyCatalogVersionDefaultsToOne()
+]]></system-out>
+</testcase>
+<testcase name="rejectsExcessiveNestingButAllowsReasonableDepth()" classname="videotag.store.JsonTest" time="0.003">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.JsonTest]/[method:rejectsExcessiveNestingButAllowsReasonableDepth()]
+display-name: rejectsExcessiveNestingButAllowsReasonableDepth()
+]]></system-out>
+</testcase>
+<testcase name="scanOnlyReturnsVideoFilesAndSkipsIgnoredDirectories()" classname="videotag.store.ScannerTest" time="0.032">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.ScannerTest]/[method:scanOnlyReturnsVideoFilesAndSkipsIgnoredDirectories()]
+display-name: scanOnlyReturnsVideoFilesAndSkipsIgnoredDirectories()
+]]></system-out>
+</testcase>
+<testcase name="mergeIdentifiesLibrariesByVolumeSerialAndRootPath()" classname="videotag.store.DataTransferTest" time="0.005">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.DataTransferTest]/[method:mergeIdentifiesLibrariesByVolumeSerialAndRootPath()]
+display-name: mergeIdentifiesLibrariesByVolumeSerialAndRootPath()
+]]></system-out>
+</testcase>
+<testcase name="isVideoRecognisesSupportedExtensionsCaseInsensitively()" classname="videotag.store.ScannerTest" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.ScannerTest]/[method:isVideoRecognisesSupportedExtensionsCaseInsensitively()]
+display-name: isVideoRecognisesSupportedExtensionsCaseInsensitively()
+]]></system-out>
+</testcase>
+<testcase name="countFilesCountsDirectChildren()" classname="videotag.store.ScannerTest" time="0.007">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.ScannerTest]/[method:countFilesCountsDirectChildren()]
+display-name: countFilesCountsDirectChildren()
+]]></system-out>
+</testcase>
+<testcase name="saveHandlesNullCollectionsGracefully()" classname="videotag.store.StoreTest" time="0.013">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.StoreTest]/[method:saveHandlesNullCollectionsGracefully()]
+display-name: saveHandlesNullCollectionsGracefully()
+]]></system-out>
+</testcase>
+<testcase name="markerRoundTripAndNeverOverwritesExistingValue()" classname="videotag.store.VolumeUtilTest" time="0.005">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.VolumeUtilTest]/[method:markerRoundTripAndNeverOverwritesExistingValue()]
+display-name: markerRoundTripAndNeverOverwritesExistingValue()
+]]></system-out>
+</testcase>
+<testcase name="saveThenLoadRoundTripsAllFields()" classname="videotag.store.StoreTest" time="0.01">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.StoreTest]/[method:saveThenLoadRoundTripsAllFields()]
+display-name: saveThenLoadRoundTripsAllFields()
+]]></system-out>
+</testcase>
+<testcase name="parsesPrimitiveAndCompositeValues()" classname="videotag.store.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.JsonTest]/[method:parsesPrimitiveAndCompositeValues()]
+display-name: parsesPrimitiveAndCompositeValues()
+]]></system-out>
+</testcase>
+<testcase name="largeCatalogIsWrittenCompact()" classname="videotag.store.StoreTest" time="0.069">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.StoreTest]/[method:largeCatalogIsWrittenCompact()]
+display-name: largeCatalogIsWrittenCompact()
+]]></system-out>
+</testcase>
+<testcase name="appDataMaintainsTagIndexAndQueries()" classname="videotag.model.ModelTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.model.ModelTest]/[method:appDataMaintainsTagIndexAndQueries()]
+display-name: appDataMaintainsTagIndexAndQueries()
+]]></system-out>
+</testcase>
+<testcase name="claimsOrphanFromAnotherLibraryByUniqueFingerprint()" classname="videotag.store.LibrarySyncTest" time="0.018">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.LibrarySyncTest]/[method:claimsOrphanFromAnotherLibraryByUniqueFingerprint()]
+display-name: claimsOrphanFromAnotherLibraryByUniqueFingerprint()
+]]></system-out>
+</testcase>
+<testcase name="volumeRootAndRelativePathWorkForTempDirectory()" classname="videotag.store.VolumeUtilTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:videotag.store.VolumeUtilTest]/[method:volumeRootAndRelativePathWorkForTempDirectory()]
+display-name: volumeRootAndRelativePathWorkForTempDirectory()
+]]></system-out>
+</testcase>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]
+display-name: JUnit Jupiter
+]]></system-out>
+</testsuite>

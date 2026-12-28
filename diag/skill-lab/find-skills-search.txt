@@ -1,0 +1,19 @@
+SkillHub 检索：windows installer packaging
+时间: 
+2026-12-09 11:06:04
+
+- 编程专家.Skill  score=0.05  下载=10855752  stars=423
+  slug: dev-expert
+  说明: 编程专家.Skill P8级编程助手,完整闭环式 全栈编程专家：Java/Php网站/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二
+- dev-expert  score=0.04977008484222783  下载=10076456  stars=40
+  slug: dev-expert
+  说明: 编程专家.Skill P8级编程助手,25年实战经验技能Skill，全栈：Java/Php网站/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范
+- 编程专家.Skill  score=0.047899408774792755  下载=5496408  stars=17
+  slug: dev-expert
+  说明: 编程专家.Skill P8级编程助手,完整闭环式 全栈编程专家：Java/Php网站/小程序/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、
+- flm-expert  score=0.04769676612564522  下载=5147122  stars=3
+  slug: dev-expert
+  说明: 编程专家.Skill P8级编程助手,丰富实战经验技能Skill，全栈：Java/Php网站/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、
+- self-improving agent  score=0.044610612560049556  下载=1893659  stars=4580
+  slug: self-improving-agent
+  说明: 记录自身发现以实现自我改进的技能

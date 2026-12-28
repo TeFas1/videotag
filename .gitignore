@@ -1,0 +1,40 @@
+# VideoTag 仓库忽略规则（当前工作区尚未初始化 git 仓库，此文件供纳入版本控制时使用）
+
+# 构建/编译产物
+/videotag/out/
+/videotag/outdev/
+/videotag/devout/
+/videotag/build/
+/videotag/dist/
+/videotag/release/
+
+# 第三方与演示素材（体积大，按需本地保留）
+/videotag/ffmpeg-master-latest-win64-gpl-shared/
+/videotag/示例演示视频/
+
+# 测试生成物（测试 jar 与 reports 是否需要入库可按评审要求调整；jar 已固定提交以保证可复现）
+/tests/build/
+/tests/reports/jacoco-core/
+/tests/reports/jacoco-all/
+/tests/reports/pytest-cov/
+/.pytest_cache/
+**/__pycache__/
+*.pyc
+.coverage
+.coverage.*
+
+# 临时与日志
+*.log
+!diag/skill-lab/*.log
+*.tmp
+*.bak
+
+# IDE / 本机配置
+.idea/
+*.iml
+.vscode/
+.env
+
+# 禁止提交真实用户数据
+videotag/dist/VideoTag/data/
+videotag/release/VideoTag-1.0.0/data/

@@ -1,0 +1,279 @@
+# javac -Xlint:all raw output (messages in English for encoding stability)
+# command: javac -encoding UTF-8 -Xlint:all -d out @vt_src.txt
+# files: 36
+# exit_code: 0
+---
+D:\project\videotag\src\videotag\ui\BackgroundPanel.java:17: warning: [serial] serializable class BackgroundPanel has no definition of serialVersionUID
+public class BackgroundPanel extends JPanel {
+       ^
+D:\project\videotag\src\videotag\ui\BackgroundPanel.java:19: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private Image image;
+                  ^
+D:\project\videotag\src\videotag\ui\BackgroundPanel.java:23: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+        setOpaque(true);
+                 ^
+D:\project\videotag\src\videotag\ui\FileBrowserPanel.java:44: warning: [serial] serializable class FileBrowserPanel has no definition of serialVersionUID
+public class FileBrowserPanel extends JPanel {
+       ^
+D:\project\videotag\src\videotag\ui\FileBrowserPanel.java:60: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final List<FolderTile> tiles = new ArrayList<>();
+                                   ^
+D:\project\videotag\src\videotag\ui\FileBrowserPanel.java:61: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final List<VideoCard> cards = new ArrayList<>();
+                                  ^
+D:\project\videotag\src\videotag\ui\FileBrowserPanel.java:70: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final List<VideoItem> tagQueue = new ArrayList<>();
+                                  ^
+D:\project\videotag\src\videotag\ui\FileBrowserPanel.java:75: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+    private final javax.swing.Timer widthTimer = new javax.swing.Timer(120, e -> applyWidths());
+                                                                            ^
+D:\project\videotag\src\videotag\ui\FileBrowserPanel.java:80: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+        setOpaque(false);
+                 ^
+D:\project\videotag\src\videotag\ui\MainFrame.java:71: warning: [serial] serializable class MainFrame has no definition of serialVersionUID
+public class MainFrame extends JFrame {
+       ^
+D:\project\videotag\src\videotag\ui\MainFrame.java:73: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final Store store;
+                        ^
+D:\project\videotag\src\videotag\ui\MainFrame.java:74: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private AppData data;
+                    ^
+D:\project\videotag\src\videotag\ui\MainFrame.java:75: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final LibraryService libs;
+                                 ^
+D:\project\videotag\src\videotag\ui\MainFrame.java:99: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private VideoItem selected;
+                      ^
+D:\project\videotag\src\videotag\ui\MainFrame.java:109: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+    private final Timer cardWidthTimer = new Timer(120, e -> applyCardWidths());
+                                                        ^
+D:\project\videotag\src\videotag\ui\MainFrame.java:121: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+        setUndecorated(true);
+                      ^
+D:\project\videotag\src\videotag\ui\UiKit.java:76: warning: [serial] serializable class ClipViewport has no definition of serialVersionUID
+    private static final class ClipViewport extends JViewport {
+                         ^
+D:\project\videotag\src\videotag\ui\UiKit.java:139: warning: [serial] serializable class RoundedPanel has no definition of serialVersionUID
+    public static class RoundedPanel extends JPanel {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:198: warning: [serial] serializable class FlatButton has no definition of serialVersionUID
+    public static class FlatButton extends JButton {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:365: warning: [serial] serializable class Chip has no definition of serialVersionUID
+    public static class Chip extends JComponent {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:370: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private final Runnable onClick;
+                               ^
+D:\project\videotag\src\videotag\ui\UiKit.java:455: warning: [serial] serializable class EllipsisLabel has no definition of serialVersionUID
+    public static class EllipsisLabel extends JComponent {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:501: warning: [serial] serializable class Pill has no definition of serialVersionUID
+    public static class Pill extends JComponent {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:637: warning: [serial] serializable class WrapPanel has no definition of serialVersionUID
+    public static class WrapPanel extends JPanel implements Scrollable {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:775: warning: [serial] serializable class ScrollColumn has no definition of serialVersionUID
+    public static class ScrollColumn extends JPanel implements Scrollable {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:812: warning: [serial] serializable class FillPanel has no definition of serialVersionUID
+    public static class FillPanel extends JPanel implements Scrollable {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:856: warning: [serial] serializable class DarkField has no definition of serialVersionUID
+    public static class DarkField extends JTextField {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:898: warning: [serial] serializable class DarkArea has no definition of serialVersionUID
+    public static class DarkArea extends JTextArea {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1033: warning: [serial] serializable class MiniSlider has no definition of serialVersionUID
+    public static class MiniSlider extends JComponent {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1037: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private final List<Runnable> listeners = new ArrayList<>();
+                                     ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1131: warning: [serial] serializable class NavItem has no definition of serialVersionUID
+    public static class NavItem extends JComponent {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1134: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private final Runnable onClick;
+                               ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1140: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private java.util.function.Consumer<MouseEvent> onContext;
+                                                        ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1320: warning: [serial] serializable class SectionTitle has no definition of serialVersionUID
+    public static class SectionTitle extends JComponent {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1350: warning: [serial] serializable class Spacer has no definition of serialVersionUID
+    public static class Spacer extends JComponent {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1371: warning: [serial] serializable class Form has no definition of serialVersionUID
+    public static class Form extends JPanel {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1421: warning: [serial] serializable class DarkDialog has no definition of serialVersionUID
+    public static class DarkDialog extends JDialog {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1708: warning: [serial] serializable class ClipHost has no definition of serialVersionUID
+    public static class ClipHost extends JPanel {
+                  ^
+D:\project\videotag\src\videotag\ui\UiKit.java:149: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setOpaque(false);
+                     ^
+D:\project\videotag\src\videotag\ui\UiKit.java:215: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setFont(Theme.font(13f, false));
+                   ^
+D:\project\videotag\src\videotag\ui\UiKit.java:379: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+                     ^
+D:\project\videotag\src\videotag\ui\UiKit.java:462: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setFont(Theme.font(size, bold));
+                   ^
+D:\project\videotag\src\videotag\ui\UiKit.java:510: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setFont(Theme.font(11f));
+                   ^
+D:\project\videotag\src\videotag\ui\UiKit.java:649: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setOpaque(false);
+                     ^
+D:\project\videotag\src\videotag\ui\UiKit.java:777: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setOpaque(false);
+                     ^
+D:\project\videotag\src\videotag\ui\UiKit.java:815: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setOpaque(false);
+                     ^
+D:\project\videotag\src\videotag\ui\UiKit.java:861: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setOpaque(false);
+                     ^
+D:\project\videotag\src\videotag\ui\UiKit.java:900: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setOpaque(false);
+                     ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1044: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+                     ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1149: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+                     ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1325: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setAlignmentX(Component.LEFT_ALIGNMENT);
+                         ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1355: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setAlignmentX(Component.LEFT_ALIGNMENT);
+                         ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1373: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setOpaque(false);
+                     ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1439: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setTitle(title);
+                    ^
+D:\project\videotag\src\videotag\ui\UiKit.java:1711: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+            setOpaque(false);
+                     ^
+D:\project\videotag\src\videotag\ui\FolderTile.java:26: warning: [serial] serializable class FolderTile has no definition of serialVersionUID
+public class FolderTile extends JComponent {
+       ^
+D:\project\videotag\src\videotag\ui\FolderTile.java:46: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+        setPreferredSize(new Dimension(w, H));
+                        ^
+D:\project\videotag\src\videotag\ui\VideoCard.java:25: warning: [serial] serializable class VideoCard has no definition of serialVersionUID
+public class VideoCard extends JComponent {
+       ^
+D:\project\videotag\src\videotag\ui\VideoCard.java:28: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final VideoItem video;
+                            ^
+D:\project\videotag\src\videotag\ui\VideoCard.java:32: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private Image thumb;
+                  ^
+D:\project\videotag\src\videotag\ui\VideoCard.java:47: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+        setPreferredSize(new Dimension(w, h));
+                        ^
+D:\project\videotag\src\videotag\ui\TagPalette.java:28: warning: [serial] serializable class TagPalette has no definition of serialVersionUID
+public class TagPalette extends JPanel {
+       ^
+D:\project\videotag\src\videotag\ui\TagPalette.java:32: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private VideoItem video;
+                      ^
+D:\project\videotag\src\videotag\ui\TagPalette.java:33: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private Runnable onChange = () -> {
+                     ^
+D:\project\videotag\src\videotag\ui\TagPalette.java:44: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+        setOpaque(false);
+                 ^
+D:\project\videotag\src\videotag\ui\TagManagePanel.java:29: warning: [serial] serializable class TagManagePanel has no definition of serialVersionUID
+public class TagManagePanel extends JPanel {
+       ^
+D:\project\videotag\src\videotag\ui\TagManagePanel.java:37: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final Map<String, String> state = new HashMap<>();
+                                      ^
+D:\project\videotag\src\videotag\ui\TagManagePanel.java:38: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final Map<String, String> errors = new HashMap<>();
+                                      ^
+D:\project\videotag\src\videotag\ui\TagManagePanel.java:43: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+        setOpaque(false);
+                 ^
+D:\project\videotag\src\videotag\ui\Inspector.java:334: warning: [serial] serializable class Inspector.ThumbBox has no definition of serialVersionUID
+    private class ThumbBox extends JComponent {
+            ^
+D:\project\videotag\src\videotag\ui\Inspector.java:335: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private Image img;
+                      ^
+D:\project\videotag\src\videotag\ui\Inspector.java:37: warning: [serial] serializable class Inspector has no definition of serialVersionUID
+public class Inspector extends JPanel {
+       ^
+D:\project\videotag\src\videotag\ui\Inspector.java:41: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private VideoItem video;
+                      ^
+D:\project\videotag\src\videotag\ui\Inspector.java:42: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final Map<Integer, UiKit.WrapPanel> chipPanels = new LinkedHashMap<>();
+                                                ^
+D:\project\videotag\src\videotag\ui\Inspector.java:48: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+        setOpaque(false);
+                 ^
+D:\project\videotag\src\videotag\ui\FolderChooser.java:404: warning: [serial] serializable class FolderChooser.FolderRow has no definition of serialVersionUID
+    private final class FolderRow extends JComponent {
+                  ^
+D:\project\videotag\src\videotag\ui\FolderPopup.java:275: warning: [serial] serializable class FolderRow has no definition of serialVersionUID
+    private static final class FolderRow extends JComponent {
+                         ^
+D:\project\videotag\src\videotag\ui\FolderPopup.java:282: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private Runnable onClick;
+                         ^
+D:\project\videotag\src\videotag\ui\FolderPopup.java:283: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private Runnable onHover;
+                         ^
+D:\project\videotag\src\videotag\ui\ImageChooser.java:414: warning: [serial] serializable class ImageChooser.PicTile has no definition of serialVersionUID
+    private final class PicTile extends JComponent {
+                  ^
+D:\project\videotag\src\videotag\ui\ImageChooser.java:418: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private Image thumb;
+                      ^
+D:\project\videotag\src\videotag\ui\ImageChooser.java:548: warning: [serial] serializable class Preview has no definition of serialVersionUID
+    private static final class Preview extends JComponent {
+                         ^
+D:\project\videotag\src\videotag\ui\ImageChooser.java:549: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private Image image;
+                      ^
+D:\project\videotag\src\videotag\ui\QuickTagDialog.java:447: warning: [serial] serializable class QuickTagDialog.Preview has no definition of serialVersionUID
+    private class Preview extends JComponent {
+            ^
+D:\project\videotag\src\videotag\ui\QuickTagDialog.java:448: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private VideoItem forItem;
+                          ^
+D:\project\videotag\src\videotag\ui\QuickTagDialog.java:449: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private Image img;
+                      ^
+D:\project\videotag\src\videotag\ui\QuickTagDialog.java:526: warning: [serial] serializable class QuickTagDialog.QueueRow has no definition of serialVersionUID
+    private class QueueRow extends JComponent {
+            ^
+D:\project\videotag\src\videotag\ui\QuickTagDialog.java:528: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private final VideoItem v;
+                                ^
+D:\project\videotag\src\videotag\ui\QuickTagDialog.java:45: warning: [serial] serializable class QuickTagDialog has no definition of serialVersionUID
+public class QuickTagDialog extends JDialog {
+       ^
+D:\project\videotag\src\videotag\ui\QuickTagDialog.java:48: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final List<VideoItem> queue = new ArrayList<>();
+                                  ^
+D:\project\videotag\src\videotag\ui\QuickTagDialog.java:51: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private VideoItem current;
+                      ^
+91 warnings

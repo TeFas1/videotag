@@ -1,0 +1,44 @@
+[11:02:41] == VideoTag 发布构建 2026-12-09 11:02:41 ==
+[11:02:41] 仓库: g:/project/videotag
+[11:02:41] javac: C:\Program Files\Common Files\Oracle\Java\javapath\javac.exe
+[11:02:41] java : C:\Program Files\Common Files\Oracle\Java\javapath\java.exe
+[11:02:41] jar  : C:\Program Files\Java\jdk-21\bin\jar.exe
+[11:02:41] -- 1/4 全量编译 src
+[11:02:41] 源文件数: 36
+[11:02:43] 编译通过
+[11:02:43] -- 2/4 内置自检
+[11:02:44] [ OK ] 扫描只识别视频文件
+[ OK ] 默认数据包含一级标签
+[ OK ] 默认不再创建作者大类
+[ OK ] 旧的默认大类被清理
+[ OK ] 自建大类保留
+[ OK ] 写入库标记文件
+[ OK ] 记录了卷序列号
+[ OK ] 找到舞蹈标签
+[ OK ] 数据文件已生成
+[ OK ] 重新加载后视频数量正确
+[ OK ] 标签持久化正确
+[ OK ] 备注换行/引号持久化正确
+[ OK ] 标签名可反查
+[ OK ] 盘符变化后能自动重新定位媒体库
+[ OK ] 重新定位到同一目录
+[ OK ] 离线判断逻辑可用
+[ OK ] 相对路径拼接正确
+[ OK ] 离线媒体库判定正确
+[ OK ] 文件名/目录名可用于智能匹配
+[ OK ] JSON 读写转义正确
+[ OK ] 相对路径使用 / 分隔
+[ OK ] 检测到 ffmpeg 状态（可选）
+
+自检结果：通过 22 项，失败 0 项
+[11:02:44] 自检通过：22 项
+[11:02:44] -- 3/4 dev 单元测试
+[11:02:45] [SyncTest] 新增数量 = 1 -> OK | 移动数量 = 1 -> OK | 删除数量 = 1 -> OK | 路径未移动的保持不变 = A/keep.mp4 -> OK | 移动后新路径 = B/move.mp4 -> OK | 移动后标签保留 = tag-l1 -> OK | 移动后仍是同一条记录 = true -> OK | 已删除记录被移除 = B/gone.mp4 -> OK | 未受影响的记录还在 = B/other.mp4 -> OK | 新增记录落到新目录 = C/new.mp4 -> OK | 跨库移动被认领 = 1 -> OK | 跨库移动后归属新库 = C/x.mp4 -> OK | 跨库移动标签保留 = keep-tag -> OK | 改名后路径更新 = D/rename-after.mp4 -> OK | 改名后标签保留 = keep-rename -> OK | 改名计为移动 = 1 -> OK | 同名替换后标签保留 = keep-replace -> OK | 同名替换更新大小 = 900 -> OK | 同名替换按路径命中（不算移动） = 0 -> OK | 空扫描不删记录 = 7 -> OK | ALL PASS
+[11:02:45] [TransferTest] ok   新增标签 1 个（奇幻已存在同名） |   ok   媒体库靠 markerId 认出，不新增 |   ok   新增记录 1 条 |   ok   合并已有记录 1 条 |   ok   新增大类 1 个 |   ok   合并同名大类 1 个 |   ok   记录仍只有一条 |   ok   一级标签保留本机 |   ok   三级标签取并集 |   ok   收藏取或 |   ok   备注保留本机 |   ok   导入的设置不覆盖本机 |   ok   同 tagName 只有一条 |   ok   同名大类合并条件 |   ok   新大类被加入 |   ok   文件夹规则合并 1 条 |   ok   规则目录归一化 |   ok   导出文件可独立加载 |   ok   替换后记录数对齐 |   ok   替换后保留本机设置 |   ok   替换后标签重建索引 |   ok   缺 folderRules 字段按空处理 | ALL PASS
+[11:02:45] [TagApplyTest] ok   一级被替换 |   ok   二级传 null 不修改 |   ok   三级只增不减 |   ok   批量返回条数 |   ok   批量生效 |   ok   子目录命中规则 |   ok   同目录改名不重复套用 |   ok   其他媒体库不套用 |   ok   范围外不套用 |   ok   不含子文件夹时不命中深层 |   ok   仅本层仍命中 |   ok   过期规则不再套用 |   ok   批量打标条数 |   ok   一级被大类覆盖 |   ok   二级被大类覆盖 |   ok   三级追加且保留原有 |   ok   跨目录移动被识别 |   ok   回调收到旧的目录 |   ok   移动后自动套用规则 |   ok   新文件也触发回调 |   ok   同目录改名不触发规则 | ALL PASS
+[11:02:45] 单元测试通过（SyncUiTest 需要图形界面，手工执行）
+[11:02:45] -- 4/4 更新发布产物
+[11:02:46] 已更新 g:\project\videotag\release\VideoTag-1.0.0\app\VideoTag.jar (291084 bytes)
+[11:02:46] 已同步 g:\project\videotag\dist\VideoTag\app\VideoTag.jar
+[11:02:46] 
+[11:02:46] 全部完成，耗时 5.7s

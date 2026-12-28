@@ -1,0 +1,14 @@
+# 测试依赖（仅开发/评审使用，不进入产品运行时）
+
+## Python（pytest 编排、契约测试、仓库工具单元测试）
+pytest==9.2.0
+pytest-cov==7.1.0
+
+## Java（jar 已随仓库放在 tests/lib/，无需 Maven/Gradle；版本见 tests/lib/README.md）
+# junit-platform-console-standalone 1.10.2  -> tests/lib/junit-platform-console-standalone-1.10.2.jar
+# org.jacoco.agent 0.8.12 (runtime)        -> tests/lib/org.jacoco.agent-0.8.12-runtime.jar
+# org.jacoco.cli 0.8.12 (nodeps)           -> tests/lib/org.jacoco.cli-0.8.12-nodeps.jar
+
+## 运行环境要求
+# - JDK 21（javac / java 在 PATH，或设置 JAVA_HOME）
+# - Python 3.13（pip install -r requirements-dev.txt；PyPI 不可达时可使用 --user -i https://pypi.org/simple）

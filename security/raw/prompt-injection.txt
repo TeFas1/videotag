@@ -1,0 +1,10 @@
+# 提示词注入扫描 · 原始扫描输出
+scanner: tools/security_scan.py v1.0
+generated: 2026-12-21
+root: D:\project
+scope: AGENTS.md、skills/、.codebuddy/rules/、review/、docs/、根 README
+files_scanned: 45
+findings: 0 
+note: 对所有 AI 配置、技能与规格文档执行规则匹配；未命中高危模式即通过。
+---
+无命中。
